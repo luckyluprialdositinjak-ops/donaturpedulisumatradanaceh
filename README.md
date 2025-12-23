@@ -1,0 +1,2 @@
+# donaturpedulisumatradanaceh
+saya lucky
